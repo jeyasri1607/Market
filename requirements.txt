@@ -1,0 +1,6 @@
+streamlit
+google-generativeai
+groq
+tavily-python
+supabase
+sqlite3
